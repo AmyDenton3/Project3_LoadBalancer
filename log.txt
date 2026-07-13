@@ -1,0 +1,25 @@
+Enter number of servers: 
+Enter simulation time: 
+
+Starting Queue: 1000
+Request processing time range: 1-500 clock cycles
+Job types: p = processing, s = streaming
+Starting Servers: 10
+Clock Cycle: 0 Queue: 990 Servers: 11
+Assigned request with processing time: 231 Job Type: s
+Clock Cycle: 1000 Queue: 916 Servers: 39
+Clock Cycle: 2000 Queue: 852 Servers: 39
+Clock Cycle: 3000 Queue: 809 Servers: 39
+Clock Cycle: 4000 Queue: 762 Servers: 38
+Clock Cycle: 5000 Queue: 705 Servers: 35
+Clock Cycle: 6000 Queue: 680 Servers: 33
+Assigned request with processing time: 396 Job Type: s
+Clock Cycle: 7000 Queue: 634 Servers: 31
+Clock Cycle: 8000 Queue: 595 Servers: 29
+Clock Cycle: 9000 Queue: 584 Servers: 29
+
+FINAL STATUS
+Ending Queue: 561
+Ending Servers: 27
+Servers Added: 29
+Servers Removed: 12

@@ -1,0 +1,171 @@
+\doxysection{Load\+Balancer Class Reference}
+\hypertarget{class_load_balancer}{}\label{class_load_balancer}\index{LoadBalancer@{LoadBalancer}}
+
+
+Manages requests and web servers.  
+
+
+
+
+{\ttfamily \+\#include $<$Load\+Balancer.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_load_balancer_ad582a2632ad2f3f0a8514a8c76871757}{Load\+Balancer}} (int starting\+Servers)
+\begin{DoxyCompactList}\small\item\em Creates a load balancer with starting servers. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_load_balancer_a69951a7bb77be7fafd4d5ad6919abd80}{\texorpdfstring{$\sim$}{\string~}\+Load\+Balancer}} ()
+\begin{DoxyCompactList}\small\item\em Destructor that frees dynamically allocated servers. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_load_balancer_abe875e987658e464f67e7c8e6ddc5faa}{add\+Request}} (\doxymbox{\hyperlink{class_request}{Request}} r)
+\begin{DoxyCompactList}\small\item\em Adds a new request to the queue. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_load_balancer_a63980814dd2442d725922051fb9b7bfe}{run\+Cycle}} ()
+\begin{DoxyCompactList}\small\item\em Runs one simulation clock cycle. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_load_balancer_afee9e94cee89d612e0e1c477ea2abe74}{balance\+Servers}} ()
+\begin{DoxyCompactList}\small\item\em Adjusts server count depending on queue size. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_load_balancer_a6f63a2cf9dc5c4045b9df32c19cc5260}{queue\+Size}} ()
+\begin{DoxyCompactList}\small\item\em Returns current queue size. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_load_balancer_a6b61dcca9dbd73a42ad3343ff2c7b43f}{server\+Count}} ()
+\begin{DoxyCompactList}\small\item\em Returns current server count. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_load_balancer_a31540e209a0a965363603b1adccfbf43}{get\+Added}} ()
+\begin{DoxyCompactList}\small\item\em Gets number of servers added. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_load_balancer_acc7ddc3aa3c765165141fc6e6ebbb9dd}{get\+Removed}} ()
+\begin{DoxyCompactList}\small\item\em Gets number of servers removed. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages requests and web servers. 
+
+The load balancer maintains a queue of requests, assigns jobs to available servers, and dynamically adjusts the number of servers based on workload. 
+
+\label{class_load_balancer_doc-constructors}
+\Hypertarget{class_load_balancer_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_load_balancer_ad582a2632ad2f3f0a8514a8c76871757}\index{LoadBalancer@{LoadBalancer}!LoadBalancer@{LoadBalancer}}
+\index{LoadBalancer@{LoadBalancer}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{LoadBalancer()}{LoadBalancer()}}
+{\footnotesize\ttfamily \label{class_load_balancer_ad582a2632ad2f3f0a8514a8c76871757} 
+Load\+Balancer::\+\+Load\+Balancer (\begin{DoxyParamCaption}\item[{int}]{starting\+Servers}{}\end{DoxyParamCaption})}
+
+
+
+Creates a load balancer with starting servers. 
+
+Creates a load balancer.
+
+
+\begin{DoxyParams}{Parameters}
+{\em starting\+Servers} & Number of initial web servers.\\
+\hline
+\end{DoxyParams}
+Initializes the simulation clock and creates the starting number of web servers. \Hypertarget{class_load_balancer_a69951a7bb77be7fafd4d5ad6919abd80}\index{LoadBalancer@{LoadBalancer}!````~LoadBalancer@{\texorpdfstring{$\sim$}{\string~}LoadBalancer}}
+\index{````~LoadBalancer@{\texorpdfstring{$\sim$}{\string~}LoadBalancer}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}LoadBalancer()}{\string~LoadBalancer()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a69951a7bb77be7fafd4d5ad6919abd80} 
+Load\+Balancer::\+\texorpdfstring{$\sim$}{\string~}\+Load\+Balancer (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor that frees dynamically allocated servers. 
+
+Releases dynamically allocated servers. 
+
+\label{class_load_balancer_doc-func-members}
+\Hypertarget{class_load_balancer_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_load_balancer_abe875e987658e464f67e7c8e6ddc5faa}\index{LoadBalancer@{LoadBalancer}!addRequest@{addRequest}}
+\index{addRequest@{addRequest}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{addRequest()}{addRequest()}}
+{\footnotesize\ttfamily \label{class_load_balancer_abe875e987658e464f67e7c8e6ddc5faa} 
+void Load\+Balancer::\+add\+Request (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_request}{Request}}}]{r}{}\end{DoxyParamCaption})}
+
+
+
+Adds a new request to the queue. 
+
+Adds a request to the queue.
+
+
+\begin{DoxyParams}{Parameters}
+{\em r} & \doxylink{class_request}{Request} to add. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_load_balancer_afee9e94cee89d612e0e1c477ea2abe74}\index{LoadBalancer@{LoadBalancer}!balanceServers@{balanceServers}}
+\index{balanceServers@{balanceServers}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{balanceServers()}{balanceServers()}}
+{\footnotesize\ttfamily \label{class_load_balancer_afee9e94cee89d612e0e1c477ea2abe74} 
+void Load\+Balancer::\+balance\+Servers (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Adjusts server count depending on queue size. 
+
+Dynamically adds or removes servers. \Hypertarget{class_load_balancer_a31540e209a0a965363603b1adccfbf43}\index{LoadBalancer@{LoadBalancer}!getAdded@{getAdded}}
+\index{getAdded@{getAdded}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{getAdded()}{getAdded()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a31540e209a0a965363603b1adccfbf43} 
+int Load\+Balancer::\+get\+Added (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets number of servers added. 
+
+\begin{DoxyReturn}{Returns}
+Total added servers. 
+\end{DoxyReturn}
+\Hypertarget{class_load_balancer_acc7ddc3aa3c765165141fc6e6ebbb9dd}\index{LoadBalancer@{LoadBalancer}!getRemoved@{getRemoved}}
+\index{getRemoved@{getRemoved}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{getRemoved()}{getRemoved()}}
+{\footnotesize\ttfamily \label{class_load_balancer_acc7ddc3aa3c765165141fc6e6ebbb9dd} 
+int Load\+Balancer::\+get\+Removed (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets number of servers removed. 
+
+\begin{DoxyReturn}{Returns}
+Total removed servers. 
+\end{DoxyReturn}
+\Hypertarget{class_load_balancer_a6f63a2cf9dc5c4045b9df32c19cc5260}\index{LoadBalancer@{LoadBalancer}!queueSize@{queueSize}}
+\index{queueSize@{queueSize}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{queueSize()}{queueSize()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a6f63a2cf9dc5c4045b9df32c19cc5260} 
+int Load\+Balancer::\+queue\+Size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Returns current queue size. 
+
+\begin{DoxyReturn}{Returns}
+Number of waiting requests. 
+\end{DoxyReturn}
+\Hypertarget{class_load_balancer_a63980814dd2442d725922051fb9b7bfe}\index{LoadBalancer@{LoadBalancer}!runCycle@{runCycle}}
+\index{runCycle@{runCycle}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{runCycle()}{runCycle()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a63980814dd2442d725922051fb9b7bfe} 
+void Load\+Balancer::\+run\+Cycle (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Runs one simulation clock cycle. 
+
+Runs one simulation cycle.
+
+Processes servers, assigns requests, and balances server count. \Hypertarget{class_load_balancer_a6b61dcca9dbd73a42ad3343ff2c7b43f}\index{LoadBalancer@{LoadBalancer}!serverCount@{serverCount}}
+\index{serverCount@{serverCount}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{serverCount()}{serverCount()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a6b61dcca9dbd73a42ad3343ff2c7b43f} 
+int Load\+Balancer::\+server\+Count (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Returns current server count. 
+
+\begin{DoxyReturn}{Returns}
+Number of active servers. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_load_balancer_8h}{Load\+Balancer.\+h}}\item 
+\doxymbox{\hyperlink{_load_balancer_8cpp}{Load\+Balancer.\+cpp}}\end{DoxyCompactItemize}

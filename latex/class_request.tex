@@ -1,0 +1,132 @@
+\doxysection{Request Class Reference}
+\hypertarget{class_request}{}\label{class_request}\index{Request@{Request}}
+
+
+Stores information about incoming web requests.  
+
+
+
+
+{\ttfamily \+\#include $<$Request.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_request_afaf8d8928de7ffff8a3767589489bd33}{Request}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_request_adb30ff956101344e438ec5321a633402}{Request}} (string in, string out, int time, char type)
+\begin{DoxyCompactList}\small\item\em Creates a request with specified values. \end{DoxyCompactList}\item 
+string \doxymbox{\hyperlink{class_request_a94ca7238f6641c4c6287d4ce48eabdde}{get\+Ip\+In}} ()
+\begin{DoxyCompactList}\small\item\em Gets incoming IP address. \end{DoxyCompactList}\item 
+string \doxymbox{\hyperlink{class_request_a46a2e21fddf9a6b6f40bb1c064ce0f96}{get\+Ip\+Out}} ()
+\begin{DoxyCompactList}\small\item\em Gets destination IP address. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_request_ac2d16d180537de65cbcd09f616b63733}{get\+Processing\+Time}} ()
+\begin{DoxyCompactList}\small\item\em Gets processing time. \end{DoxyCompactList}\item 
+char \doxymbox{\hyperlink{class_request_afb1975de9ed529b8edaeb20bb80ed865}{get\+Job\+Type}} ()
+\begin{DoxyCompactList}\small\item\em Gets job type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Stores information about incoming web requests. 
+
+Each request contains an input IP address, output IP address, processing time, and job type. 
+
+\label{class_request_doc-constructors}
+\Hypertarget{class_request_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_request_afaf8d8928de7ffff8a3767589489bd33}\index{Request@{Request}!Request@{Request}}
+\index{Request@{Request}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{Request()}{Request()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_request_afaf8d8928de7ffff8a3767589489bd33} 
+Request::\+\+Request (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Default constructor. 
+
+Creates an empty request. \Hypertarget{class_request_adb30ff956101344e438ec5321a633402}\index{Request@{Request}!Request@{Request}}
+\index{Request@{Request}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{Request()}{Request()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_request_adb30ff956101344e438ec5321a633402} 
+Request::\+\+Request (\begin{DoxyParamCaption}\item[{string}]{in}{, }\item[{string}]{out}{, }\item[{int}]{time}{, }\item[{char}]{type}{}\end{DoxyParamCaption})}
+
+
+
+Creates a request with specified values. 
+
+Creates a request with values.
+
+
+\begin{DoxyParams}{Parameters}
+{\em in} & Incoming IP address. \\
+\hline
+{\em out} & Destination IP address. \\
+\hline
+{\em time} & Processing time required. \\
+\hline
+{\em type} & Job type (p or s). \\
+\hline
+\end{DoxyParams}
+
+
+\label{class_request_doc-func-members}
+\Hypertarget{class_request_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_request_a94ca7238f6641c4c6287d4ce48eabdde}\index{Request@{Request}!getIpIn@{getIpIn}}
+\index{getIpIn@{getIpIn}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{getIpIn()}{getIpIn()}}
+{\footnotesize\ttfamily \label{class_request_a94ca7238f6641c4c6287d4ce48eabdde} 
+string Request::\+get\+Ip\+In (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets incoming IP address. 
+
+\begin{DoxyReturn}{Returns}
+Source IP address. 
+\end{DoxyReturn}
+\Hypertarget{class_request_a46a2e21fddf9a6b6f40bb1c064ce0f96}\index{Request@{Request}!getIpOut@{getIpOut}}
+\index{getIpOut@{getIpOut}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{getIpOut()}{getIpOut()}}
+{\footnotesize\ttfamily \label{class_request_a46a2e21fddf9a6b6f40bb1c064ce0f96} 
+string Request::\+get\+Ip\+Out (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets destination IP address. 
+
+\begin{DoxyReturn}{Returns}
+Destination IP address. 
+\end{DoxyReturn}
+\Hypertarget{class_request_afb1975de9ed529b8edaeb20bb80ed865}\index{Request@{Request}!getJobType@{getJobType}}
+\index{getJobType@{getJobType}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{getJobType()}{getJobType()}}
+{\footnotesize\ttfamily \label{class_request_afb1975de9ed529b8edaeb20bb80ed865} 
+char Request::\+get\+Job\+Type (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets job type. 
+
+\begin{DoxyReturn}{Returns}
+p for processing or s for streaming. 
+\end{DoxyReturn}
+\Hypertarget{class_request_ac2d16d180537de65cbcd09f616b63733}\index{Request@{Request}!getProcessingTime@{getProcessingTime}}
+\index{getProcessingTime@{getProcessingTime}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{getProcessingTime()}{getProcessingTime()}}
+{\footnotesize\ttfamily \label{class_request_ac2d16d180537de65cbcd09f616b63733} 
+int Request::\+get\+Processing\+Time (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets processing time. 
+
+\begin{DoxyReturn}{Returns}
+Number of clock cycles. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_request_8h}{Request.\+h}}\item 
+\doxymbox{\hyperlink{_request_8cpp}{Request.\+cpp}}\end{DoxyCompactItemize}
